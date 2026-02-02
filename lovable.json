@@ -1,0 +1,15 @@
+{
+  "name": "smart-neckband",
+  "description": "Pet health monitoring platform with smart neckband telemetry, AI insights, real-time analytics, and tele-vet features.",
+  "dependencies": {
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "react-router-dom": "^7.13.0",
+    "axios": "^1.13.2",
+    "recharts": "^3.7.0",
+    "leaflet": "^1.9.4",
+    "react-leaflet": "^5.0.0",
+    "lucide-react": "^0.562.0",
+    "react-hot-toast": "^2.6.0"
+  }
+}

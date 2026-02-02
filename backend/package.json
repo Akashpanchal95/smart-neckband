@@ -1,0 +1,48 @@
+{
+  "name": "project",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node --max-old-space-size=4096 --expose-gc dist/server.js",
+    "dev": "node --max-old-space-size=4096 --expose-gc node_modules/ts-node/dist/bin.js src/server.ts",
+    "setup-db": "ts-node src/setup_db.ts",
+    "verify-db": "ts-node src/verify_db.ts",
+    "reset-admin": "ts-node src/reset_admin_password.ts",
+    "ingest": "ts-node src/ingest_simulation.ts",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "@types/compression": "^1.8.1",
+    "@types/mqtt": "^0.0.34",
+    "@types/node": "^25.0.10",
+    "@types/pg": "^8.16.0",
+    "bcryptjs": "^3.0.3",
+    "compression": "^1.8.1",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "helmet": "^8.1.0",
+    "jsonwebtoken": "^9.0.3",
+    "mqtt": "^5.14.1",
+    "pg": "^8.17.2",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  },
+  "devDependencies": {
+    "@types/bcryptjs": "^2.4.6",
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
+    "@types/jsonwebtoken": "^9.0.10"
+  },
+  "overrides": {
+    "glob": "^9.4.0",
+    "rimraf": "^4.4.1",
+    "@xmldom/xmldom": "^0.8.0"
+  }
+}
